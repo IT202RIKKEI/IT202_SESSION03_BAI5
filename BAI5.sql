@@ -1,7 +1,7 @@
 CREATE TABLE CART_ITEM (
 	cardItem_id INT PRIMARY KEY AUTO_INCREMENT,
-    user_id INT NOT NULL CHECK(user_id >=0),
-    product_id INT NOT NULL CHECK(product_id >=0),
+    user_id INT NOT NULL CHECK(user_id >=0) UNIQUE,
+    product_id INT NOT NULL CHECK(product_id >=0) UNIQUE,
     Quantity INT NOT NULL CHECK(Quantity >=0),
     Added_date DATETIME DEFAULT current_timestamp
 );
